@@ -1,0 +1,4 @@
+# These owners will be automatically requested for review on every pull request.
+# Replace @<maxim-github-username> with Maxim's actual GitHub username once added as a collaborator.
+
+*       @gordonofek @<maxim-github-username>
