@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ML Experiments, Weights & Large Data
+wandb/
+mlruns/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.h5
+*.hdf5
+*.tif
+*.tiff
+*.nc
+*.zarr/
+data/raw/
+data/processed/
+outputs/
+checkpoints/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.obsidian/
